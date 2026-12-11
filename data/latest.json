@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-11T01:56:16.000Z",
+ "generatedAt": "2026-12-11T17:58:21.000Z",
  "summary": {
   "total": 16,
-  "up": 15,
+  "up": 14,
   "degraded": 1,
-  "down": 0
+  "down": 1
  },
- "headline": "15 of 16 sites are up. 1 is degraded: Among the Nations.",
+ "headline": "1 of 16 sites is down: Vardar Transportation. 1 is degraded: Among the Nations.",
  "sites": [
   {
    "slug": "williamsdigital",
@@ -14,10 +14,10 @@
    "url": "https://williamsdigital.io/",
    "owner": "own",
    "status": "up",
-   "ms": 295,
+   "ms": 323,
    "httpStatus": 200,
-   "sslDays": 76,
-   "checkedAt": 1796954270,
+   "sslDays": 75,
+   "checkedAt": 1797011908,
    "paths": [
     "/contact",
     "/portfolio"
@@ -26,7 +26,7 @@
    "renderChars": 7546,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -36,18 +36,18 @@
    "url": "https://theauburnnetwork.com/",
    "owner": "own",
    "status": "up",
-   "ms": 633,
+   "ms": 836,
    "httpStatus": 200,
    "sslDays": 52,
-   "checkedAt": 1796954270,
+   "checkedAt": 1797011908,
    "paths": [
     "/login"
    ],
-   "domainDays": 265,
-   "renderChars": 5894,
+   "domainDays": 264,
+   "renderChars": 5706,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -57,10 +57,10 @@
    "url": "https://canvassports.app/",
    "owner": "own",
    "status": "up",
-   "ms": 428,
+   "ms": 285,
    "httpStatus": 200,
    "sslDays": 74,
-   "checkedAt": 1796954270,
+   "checkedAt": 1797011908,
    "paths": [
     "/portal"
    ],
@@ -68,7 +68,7 @@
    "renderChars": 6098,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -78,16 +78,16 @@
    "url": "https://filmroomhq.com/",
    "owner": "own",
    "status": "up",
-   "ms": 747,
+   "ms": 646,
    "httpStatus": 200,
    "sslDays": 59,
-   "checkedAt": 1796954270,
+   "checkedAt": 1797011908,
    "paths": [],
    "domainDays": 205,
    "renderChars": 6098,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -97,10 +97,10 @@
    "url": "https://legacysportshq.com/",
    "owner": "own",
    "status": "up",
-   "ms": 943,
+   "ms": 982,
    "httpStatus": 200,
-   "sslDays": 56,
-   "checkedAt": 1796954270,
+   "sslDays": 55,
+   "checkedAt": 1797011908,
    "paths": [
     "/scores",
     "/brackets"
@@ -109,7 +109,7 @@
    "renderChars": 8340,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -119,18 +119,18 @@
    "url": "https://welcomehoa.com/",
    "owner": "own",
    "status": "up",
-   "ms": 391,
+   "ms": 362,
    "httpStatus": 200,
-   "sslDays": 85,
-   "checkedAt": 1796954270,
+   "sslDays": 84,
+   "checkedAt": 1797011908,
    "paths": [
     "/app/auth.html"
    ],
-   "domainDays": 298,
+   "domainDays": 297,
    "renderChars": 7689,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365864,
+   "since": 1794420478,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -140,10 +140,10 @@
    "url": "https://ridgepole.io/",
    "owner": "own",
    "status": "up",
-   "ms": 312,
+   "ms": 251,
    "httpStatus": 200,
    "sslDays": 74,
-   "checkedAt": 1796954283,
+   "checkedAt": 1797011917,
    "paths": [
     "/contractors",
     "/demo/dashboard.html"
@@ -152,7 +152,7 @@
    "renderChars": 5196,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365872,
+   "since": 1794420486,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -162,19 +162,19 @@
    "url": "https://buyauburn.com/",
    "owner": "own",
    "status": "up",
-   "ms": 204,
+   "ms": 347,
    "httpStatus": 200,
-   "sslDays": 85,
-   "checkedAt": 1796954284,
+   "sslDays": 84,
+   "checkedAt": 1797011918,
    "paths": [
     "/directory.html",
     "/apply.html"
    ],
    "domainDays": 102,
-   "renderChars": 4306,
+   "renderChars": 3604,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365872,
+   "since": 1794420486,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -184,16 +184,16 @@
    "url": "https://simpatico-peach.vercel.app/",
    "owner": "own",
    "status": "up",
-   "ms": 1077,
+   "ms": 1112,
    "httpStatus": 200,
-   "sslDays": 49,
-   "checkedAt": 1796954284,
+   "sslDays": 48,
+   "checkedAt": 1797011918,
    "paths": [
     "/spaces",
     "/login"
    ],
    "domainDays": null,
-   "renderChars": 4225,
+   "renderChars": 4216,
    "failedPaths": [],
    "tries": 1,
    "since": 1795697441,
@@ -206,15 +206,15 @@
    "url": "https://swordandcrownsalon.com/",
    "owner": "client",
    "status": "up",
-   "ms": 286,
+   "ms": 365,
    "httpStatus": 200,
    "sslDays": 53,
-   "checkedAt": 1796954285,
+   "checkedAt": 1797011919,
    "paths": [
     "/consultation",
     "/wigs"
    ],
-   "domainDays": 352,
+   "domainDays": 351,
    "renderChars": 8153,
    "failedPaths": [],
    "tries": 1,
@@ -228,10 +228,10 @@
    "url": "https://cornerstoneadj.com/",
    "owner": "client",
    "status": "up",
-   "ms": 482,
+   "ms": 439,
    "httpStatus": 200,
    "sslDays": 51,
-   "checkedAt": 1796954286,
+   "checkedAt": 1797011920,
    "paths": [
     "/assign",
     "/contact"
@@ -240,7 +240,7 @@
    "renderChars": 5650,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365875,
+   "since": 1794420488,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -250,15 +250,15 @@
    "url": "https://atnmissions.org/",
    "owner": "client",
    "status": "degraded",
-   "ms": 267,
+   "ms": 349,
    "httpStatus": 200,
    "sslDays": 79,
-   "checkedAt": 1796954287,
+   "checkedAt": 1797011921,
    "paths": [
     "/giving",
     "/store"
    ],
-   "domainDays": 285,
+   "domainDays": 284,
    "renderChars": 4753,
    "failedPaths": [
     {
@@ -282,10 +282,10 @@
    "url": "https://sennmedicine.com/",
    "owner": "client",
    "status": "up",
-   "ms": 328,
+   "ms": 219,
    "httpStatus": 200,
-   "sslDays": 86,
-   "checkedAt": 1796954288,
+   "sslDays": 85,
+   "checkedAt": 1797011921,
    "paths": [
     "/enroll"
    ],
@@ -293,7 +293,7 @@
    "renderChars": 8321,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365878,
+   "since": 1794420490,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -303,10 +303,10 @@
    "url": "https://weaddalogo.com/",
    "owner": "client",
    "status": "up",
-   "ms": 435,
+   "ms": 531,
    "httpStatus": 200,
-   "sslDays": 39,
-   "checkedAt": 1796954290,
+   "sslDays": 38,
+   "checkedAt": 1797011923,
    "paths": [
     "/shop",
     "/custom"
@@ -315,7 +315,7 @@
    "renderChars": 4137,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365878,
+   "since": 1794420491,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -324,22 +324,23 @@
    "name": "Vardar Transportation",
    "url": "https://vardartransportation.com/",
    "owner": "client",
-   "status": "up",
-   "ms": 238,
-   "httpStatus": 200,
+   "status": "down",
+   "ms": 10493,
+   "httpStatus": 0,
    "sslDays": 81,
-   "checkedAt": 1796954291,
+   "checkedAt": 1797011965,
    "paths": [
     "/weddings",
     "/airport"
    ],
    "domainDays": 550,
-   "renderChars": 6356,
+   "renderChars": null,
    "failedPaths": [],
-   "tries": 1,
-   "since": 1795818190,
-   "uptime24h": 100,
-   "uptime30d": 98.9
+   "tries": 3,
+   "since": 1797011965,
+   "uptime24h": 50,
+   "uptime30d": 97.7,
+   "note": "UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "slug": "cartpath",
@@ -347,10 +348,10 @@
    "url": "https://cartpathclub.com/",
    "owner": "client",
    "status": "up",
-   "ms": 446,
+   "ms": 192,
    "httpStatus": 200,
    "sslDays": 31,
-   "checkedAt": 1796954293,
+   "checkedAt": 1797011924,
    "paths": [
     "/apply",
     "/members"
@@ -359,10 +360,10 @@
    "renderChars": 12478,
    "failedPaths": [],
    "tries": 1,
-   "since": 1794365880,
+   "since": 1794420493,
    "uptime24h": 100,
    "uptime30d": 100
   }
  ],
- "incidentsOpen": 0
+ "incidentsOpen": 1
 }
