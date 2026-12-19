@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:29:18.000Z",
+ "generatedAt": "2026-12-19T01:36:47.000Z",
  "summary": {
   "total": 16,
   "up": 15,
@@ -14,10 +14,10 @@
    "url": "https://williamsdigital.io/",
    "owner": "own",
    "status": "up",
-   "ms": 152,
+   "ms": 401,
    "httpStatus": 200,
    "sslDays": 68,
-   "checkedAt": 1797632959,
+   "checkedAt": 1797644214,
    "paths": [
     "/contact",
     "/portfolio"
@@ -26,7 +26,7 @@
    "renderChars": 7546,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -36,18 +36,18 @@
    "url": "https://theauburnnetwork.com/",
    "owner": "own",
    "status": "up",
-   "ms": 602,
+   "ms": 793,
    "httpStatus": 200,
    "sslDays": 44,
-   "checkedAt": 1797632959,
+   "checkedAt": 1797644214,
    "paths": [
     "/login"
    ],
    "domainDays": 257,
-   "renderChars": 6034,
+   "renderChars": 6032,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -57,10 +57,10 @@
    "url": "https://canvassports.app/",
    "owner": "own",
    "status": "up",
-   "ms": 221,
+   "ms": 467,
    "httpStatus": 200,
-   "sslDays": 67,
-   "checkedAt": 1797632959,
+   "sslDays": 66,
+   "checkedAt": 1797644214,
    "paths": [
     "/portal"
    ],
@@ -68,7 +68,7 @@
    "renderChars": 6098,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -78,16 +78,16 @@
    "url": "https://filmroomhq.com/",
    "owner": "own",
    "status": "up",
-   "ms": 379,
+   "ms": 438,
    "httpStatus": 200,
    "sslDays": 51,
-   "checkedAt": 1797632959,
+   "checkedAt": 1797644214,
    "paths": [],
-   "domainDays": 198,
+   "domainDays": 197,
    "renderChars": 6098,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -97,10 +97,10 @@
    "url": "https://legacysportshq.com/",
    "owner": "own",
    "status": "up",
-   "ms": 748,
+   "ms": 700,
    "httpStatus": 200,
    "sslDays": 48,
-   "checkedAt": 1797632959,
+   "checkedAt": 1797644214,
    "paths": [
     "/scores",
     "/brackets"
@@ -109,7 +109,7 @@
    "renderChars": 8279,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -119,10 +119,10 @@
    "url": "https://welcomehoa.com/",
    "owner": "own",
    "status": "up",
-   "ms": 175,
+   "ms": 231,
    "httpStatus": 200,
    "sslDays": 77,
-   "checkedAt": 1797632959,
+   "checkedAt": 1797644214,
    "paths": [
     "/app/auth.html"
    ],
@@ -130,7 +130,7 @@
    "renderChars": 7689,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043060,
+   "since": 1795061170,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -140,19 +140,19 @@
    "url": "https://ridgepole.io/",
    "owner": "own",
    "status": "up",
-   "ms": 256,
+   "ms": 246,
    "httpStatus": 200,
-   "sslDays": 67,
-   "checkedAt": 1797632966,
+   "sslDays": 66,
+   "checkedAt": 1797644217,
    "paths": [
     "/contractors",
     "/demo/dashboard.html"
    ],
-   "domainDays": 280,
+   "domainDays": 279,
    "renderChars": 5196,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043070,
+   "since": 1795061178,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -162,19 +162,19 @@
    "url": "https://buyauburn.com/",
    "owner": "own",
    "status": "up",
-   "ms": 112,
+   "ms": 225,
    "httpStatus": 200,
    "sslDays": 77,
-   "checkedAt": 1797632966,
+   "checkedAt": 1797644217,
    "paths": [
     "/directory.html",
     "/apply.html"
    ],
    "domainDays": 94,
-   "renderChars": 3996,
+   "renderChars": 4264,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043070,
+   "since": 1795061178,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -184,16 +184,16 @@
    "url": "https://simpatico-peach.vercel.app/",
    "owner": "own",
    "status": "up",
-   "ms": 360,
+   "ms": 988,
    "httpStatus": 200,
    "sslDays": 41,
-   "checkedAt": 1797632966,
+   "checkedAt": 1797644217,
    "paths": [
     "/spaces",
     "/login"
    ],
    "domainDays": null,
-   "renderChars": 4223,
+   "renderChars": 4216,
    "failedPaths": [],
    "tries": 1,
    "since": 1795697441,
@@ -206,10 +206,10 @@
    "url": "https://swordandcrownsalon.com/",
    "owner": "client",
    "status": "up",
-   "ms": 322,
+   "ms": 304,
    "httpStatus": 200,
    "sslDays": 45,
-   "checkedAt": 1797632968,
+   "checkedAt": 1797644219,
    "paths": [
     "/consultation",
     "/wigs"
@@ -218,7 +218,7 @@
    "renderChars": 8390,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043072,
+   "since": 1795061180,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -228,10 +228,10 @@
    "url": "https://cornerstoneadj.com/",
    "owner": "client",
    "status": "up",
-   "ms": 410,
+   "ms": 398,
    "httpStatus": 200,
    "sslDays": 43,
-   "checkedAt": 1797632968,
+   "checkedAt": 1797644219,
    "paths": [
     "/assign",
     "/contact"
@@ -240,7 +240,7 @@
    "renderChars": 5650,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043073,
+   "since": 1795061181,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -250,10 +250,10 @@
    "url": "https://atnmissions.org/",
    "owner": "client",
    "status": "degraded",
-   "ms": 87,
+   "ms": 402,
    "httpStatus": 200,
    "sslDays": 72,
-   "checkedAt": 1797632970,
+   "checkedAt": 1797644220,
    "paths": [
     "/giving",
     "/store"
@@ -282,10 +282,10 @@
    "url": "https://sennmedicine.com/",
    "owner": "client",
    "status": "up",
-   "ms": 146,
+   "ms": 207,
    "httpStatus": 200,
    "sslDays": 78,
-   "checkedAt": 1797632970,
+   "checkedAt": 1797644220,
    "paths": [
     "/enroll"
    ],
@@ -293,7 +293,7 @@
    "renderChars": 8321,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043074,
+   "since": 1795061182,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -303,10 +303,10 @@
    "url": "https://weaddalogo.com/",
    "owner": "client",
    "status": "up",
-   "ms": 402,
+   "ms": 199,
    "httpStatus": 200,
    "sslDays": 31,
-   "checkedAt": 1797632971,
+   "checkedAt": 1797644222,
    "paths": [
     "/shop",
     "/custom"
@@ -315,7 +315,7 @@
    "renderChars": 4137,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043075,
+   "since": 1795061184,
    "uptime24h": 100,
    "uptime30d": 100
   },
@@ -325,15 +325,15 @@
    "url": "https://vardartransportation.com/",
    "owner": "client",
    "status": "up",
-   "ms": 93,
+   "ms": 232,
    "httpStatus": 200,
-   "sslDays": 74,
-   "checkedAt": 1797632972,
+   "sslDays": 73,
+   "checkedAt": 1797644224,
    "paths": [
     "/weddings",
     "/airport"
    ],
-   "domainDays": 543,
+   "domainDays": 542,
    "renderChars": 6356,
    "failedPaths": [],
    "tries": 1,
@@ -347,10 +347,10 @@
    "url": "https://cartpathclub.com/",
    "owner": "client",
    "status": "up",
-   "ms": 102,
+   "ms": 275,
    "httpStatus": 200,
    "sslDays": 85,
-   "checkedAt": 1797632972,
+   "checkedAt": 1797644224,
    "paths": [
     "/apply",
     "/members"
@@ -359,7 +359,7 @@
    "renderChars": 12478,
    "failedPaths": [],
    "tries": 1,
-   "since": 1795043076,
+   "since": 1795061186,
    "uptime24h": 100,
    "uptime30d": 100
   }
