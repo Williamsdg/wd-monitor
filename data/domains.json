@@ -13,7 +13,8 @@
  },
  "legacysportshq.com": {
   "expiresAt": "2029-07-01T21:55:53Z",
-  "checkedAt": 1797963715
+  "checkedAt": 1797981431,
+  "error": "The operation was aborted due to timeout"
  },
  "filmroomhq.com": {
   "expiresAt": "2027-07-04T22:42:46Z",
@@ -45,11 +46,11 @@
  },
  "vardartransportation.com": {
   "expiresAt": "2028-06-14T01:06:51Z",
-  "checkedAt": 1797963715
+  "checkedAt": 1798064231
  },
  "cartpathclub.com": {
   "expiresAt": "2027-02-24T22:11:57Z",
-  "checkedAt": 1797963715
+  "checkedAt": 1798064231
  },
  "sennmedicine.com": {
   "expiresAt": "2029-01-21T21:51:24Z",
