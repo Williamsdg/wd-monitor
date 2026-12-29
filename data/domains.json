@@ -13,7 +13,7 @@
  },
  "legacysportshq.com": {
   "expiresAt": "2029-07-01T21:55:53Z",
-  "checkedAt": 1798422031,
+  "checkedAt": 1798447428,
   "error": "The operation was aborted due to timeout"
  },
  "filmroomhq.com": {
@@ -26,12 +26,11 @@
  },
  "welcomehoa.com": {
   "expiresAt": "2027-10-05T17:23:24Z",
-  "checkedAt": 1798437551
+  "checkedAt": 1798530228
  },
  "buyauburn.com": {
   "expiresAt": "2027-03-23T19:34:08Z",
-  "checkedAt": 1798422031,
-  "error": "The operation was aborted due to timeout"
+  "checkedAt": 1798530228
  },
  "cornerstoneadj.com": {
   "expiresAt": "2027-10-25T18:23:04Z",
