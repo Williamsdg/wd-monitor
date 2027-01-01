@@ -67,5 +67,74 @@
     "narrative": false
    }
   ]
+ },
+ "2026-12": {
+  "label": "December 2026",
+  "builtAt": 1798835810,
+  "reports": [
+   {
+    "slug": "sword-and-crown",
+    "name": "Sword and Crown Salon",
+    "uptime": 100,
+    "avgMs": 366,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/sword-and-crown.html",
+    "narrative": false
+   },
+   {
+    "slug": "cornerstone",
+    "name": "Cornerstone Claims",
+    "uptime": 100,
+    "avgMs": 427,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/cornerstone.html",
+    "narrative": false
+   },
+   {
+    "slug": "atn-missions",
+    "name": "Among the Nations",
+    "uptime": 100,
+    "avgMs": 386,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/atn-missions.html",
+    "narrative": false
+   },
+   {
+    "slug": "senn-medicine",
+    "name": "Senn Medicine",
+    "uptime": 100,
+    "avgMs": 185,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/senn-medicine.html",
+    "narrative": false
+   },
+   {
+    "slug": "weaddalogo",
+    "name": "WeAddALogo",
+    "uptime": 100,
+    "avgMs": 445,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/weaddalogo.html",
+    "narrative": false
+   },
+   {
+    "slug": "vardar",
+    "name": "Vardar Transportation",
+    "uptime": 98.9,
+    "avgMs": 301,
+    "downtimeMin": 15,
+    "file": "data/reports/2026-12/vardar.html",
+    "narrative": false
+   },
+   {
+    "slug": "cartpath",
+    "name": "CartPath",
+    "uptime": 100,
+    "avgMs": 187,
+    "downtimeMin": 0,
+    "file": "data/reports/2026-12/cartpath.html",
+    "narrative": false
+   }
+  ]
  }
 }
